@@ -1,1 +1,1 @@
-Welcome to the ChunkAnimator wiki!
+Welcome to the Chunk Animator wiki. Visit the [Config](https://github.com/Harleyoc1/ChunkAnimator/wiki/Config) page to learn about the different configuration options provided. 
