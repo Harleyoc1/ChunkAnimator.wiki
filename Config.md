@@ -1,7 +1,5 @@
 The config can be found in the following location within your Minecraft directory: `/config/chunkanimator-client.toml`. It allows you to customise the animations in the following ways.
 
-If you’d like to see new config options, such as more animations modes, please [open a feature request](https://github.com/Harleyoc1/ChunkAnimator/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=).
-
 ## Mode
 This describes how the chunks should be animated. There are currently five modes (0-4), which are detailed below. The default is `0`, in which the chunks animate from below. 
 
@@ -31,3 +29,5 @@ This describes the length of the animation, in milliseconds. The default is `1,0
 
 ## Disable Around Player
 If this is enabled the chunks in close range of the player will not be animated, and will instead appear instantly like normal. This is disabled by default (`false`). 
+
+If you’d like to see new config options, such as more animations modes, please [open a feature request](https://github.com/Harleyoc1/ChunkAnimator/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=).
