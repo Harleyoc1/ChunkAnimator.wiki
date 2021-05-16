@@ -30,4 +30,5 @@ This describes the length of the animation, in milliseconds. The default is `1,0
 ## Disable Around Player
 If this is enabled the chunks in close range of the player will not be animated, and will instead appear instantly like normal. This is disabled by default (`false`). 
 
+## Other Config Options
 If you’d like to see new config options, such as more animations modes, please [open a feature request](https://github.com/Harleyoc1/ChunkAnimator/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=).
